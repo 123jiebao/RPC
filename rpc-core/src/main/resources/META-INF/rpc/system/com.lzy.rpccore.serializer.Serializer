@@ -1,0 +1,3 @@
+jdk=com.lzy.rpccore.serializer.JdkSerializer
+json=com.lzy.rpccore.serializer.JsonSerializer
+kryo=com.lzy.rpccore.serializer.KryoSerializer

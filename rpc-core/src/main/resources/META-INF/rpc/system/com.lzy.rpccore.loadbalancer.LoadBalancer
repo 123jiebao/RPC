@@ -1,0 +1,3 @@
+roundRobin=com.lzy.rpccore.loadbalancer.RoundRobinLoadBalancer
+random=com.lzy.rpccore.loadbalancer.RandomLoadBalancer
+consistentHash=com.lzy.rpccore.loadbalancer.ConsistentHashLoadBalancer

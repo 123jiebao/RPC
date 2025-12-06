@@ -1,0 +1,5 @@
+rpc:
+  name: lzy
+  version: 1.0
+  serverHost: localhost
+  serverPort: 8080

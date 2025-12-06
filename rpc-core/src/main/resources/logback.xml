@@ -1,0 +1,21 @@
+<configuration>
+    <!-- 定义控制台输出格式 -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <!-- 简洁格式：时间 | 级别 | 类名.方法() | 消息 -->
+            <pattern>%d{HH:mm:ss} [%-5level] %logger{0}.%M() - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- 设置根日志级别为 INFO，只输出 INFO 及以上 -->
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+
+    <!-- 关闭某些框架的 DEBUG 日志 -->
+    <logger name="io.netty" level="WARN"/>
+    <logger name="io.vertx" level="WARN"/>
+    <logger name="org.apache" level="WARN"/>
+    <logger name="com.lzy.rpccore" level="INFO"/> <!-- 保留你的核心日志 -->
+    <logger name="com.lzy.provider" level="INFO"/>
+</configuration>

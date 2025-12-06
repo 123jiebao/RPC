@@ -1,0 +1,4 @@
+failBack=com.lzy.rpccore.fault.tolerant.FailBackTolerantStrategy
+failFast=com.lzy.rpccore.fault.tolerant.FailFastTolerantStrategy
+failOver=com.lzy.rpccore.fault.tolerant.FailOverTolerantStrategy
+failSafe=com.lzy.rpccore.fault.tolerant.FailSafeTolerantStrategy

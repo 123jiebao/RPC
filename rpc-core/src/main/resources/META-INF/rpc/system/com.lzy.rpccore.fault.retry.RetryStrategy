@@ -1,0 +1,3 @@
+no=com.lzy.rpccore.fault.retry.NoRetryStrategy
+fixedInterval=com.lzy.rpccore.fault.retry.FixedIntervalRetryStrategy
+exponentialBackoff=com.lzy.rpccore.fault.retry.ExponentialBackoffRetryStrategy

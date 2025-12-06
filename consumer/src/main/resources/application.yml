@@ -1,0 +1,10 @@
+rpc:
+  name: lzy-rpc
+  version: 1.0
+  serverHost: localhost
+  serverPort: 8102
+  mock: false
+  serializer: json
+  loadBalancer: consistentHash
+  retryStrategy: fixedInterval
+  tolerantStrategy: failBack
